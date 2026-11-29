@@ -1,7 +1,9 @@
 /*
+
 Definition: Stores unique elements without maintaining sorted order. Uses hashing.
 
-Code:
+Code"
+
 unordered_set<int> st;
 
 st.insert(10);
@@ -30,8 +32,6 @@ Delete	O(1)	O(n)
 Use when: You need fast searching and duplicate detection.
 
 Important LeetCode example: Contains Duplicate (217)
-Code:
-
 unordered_set<int> st;
 
 for(int x : nums) {
@@ -43,6 +43,5 @@ for(int x : nums) {
 }
 
 return false;
-
 
 */
